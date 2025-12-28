@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Новым 2026 Годом! ✨</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background: linear-gradient(135deg, #1a0f1a 0%, #2d1b2d 50%, #1a0f1a 100%);
+            color: #e8d8c3;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            padding: 20px;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(120, 70, 120, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(70, 120, 120, 0.1) 0%, transparent 40%),
+                url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23b8860b' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.4;
+            z-index: 0;
+        }
+
+        .vintage-pattern {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(184, 134, 11, 0.05) 2px, rgba(184, 134, 11, 0.05) 4px),
+                repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(184, 134, 11, 0.05) 2px, rgba(184, 134, 11, 0.05) 4px);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            z-index: 2;
+            position: relative;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 30px;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            color: #d4af37;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 2px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+        }
+
+        .card-wrapper {
+            position: relative;
+            width: 100%;
+            height: 380px;
+            perspective: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transition: transform 1.8s cubic-bezier(0.645, 0.045, 0.355, 1);
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border-radius: 3px;
+        }
+
+        .card.open {
+            transform: rotateY(-180deg);
+        }
+
+        .card-front, .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 3px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-front {
+            background: linear-gradient(135deg, #2a1b2a 0%, #3a2a3a 100%);
+            border: 12px solid #5d4037;
+            border-image: url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cpattern id='border' width='20' height='20' patternUnits='userSpaceOnUse'%3E%3Cpath d='M0,0 L20,0 L20,20 L0,20 Z' fill='none' stroke='%23d4af37' stroke-width='2'/%3E%3C/g%3E%3C/defs%3E%3Crect width='100' height='100' fill='url(%23border)'/%3E%3C/svg%3E") 12;
+        }
+
+        .card-front-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            text-align: center;
+            background: 
+                radial-gradient(circle at 30% 20%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(120, 81, 169, 0.1) 0%, transparent 50%);
+            position: relative;
+        }
+
+        .card-front h2 {
+            font-size: 2.5rem;
+            color: #d4af37;
+            margin-bottom: 20px;
+            font-family: 'Caveat', cursive;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            padding: 10px 30px;
+        }
+
+        .card-front h2::before, .card-front h2::after {
+            content: '❄️';
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+        }
+
+        .card-front h2::before { left: 0; }
+        .card-front h2::after { right: 0; }
+
+        .card-front p {
+            font-size: 1.3rem;
+            color: #e8d8c3;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            max-width: 80%;
+        }
+
+        .open-button {
+            background: linear-gradient(to bottom, #d4af37, #b8860b);
+            border: 2px solid #8b6914;
+            padding: 12px 30px;
+            border-radius: 25px;
+            color: #2a1b2a;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            animation: buttonGlow 3s infinite;
+        }
+
+        @keyframes buttonGlow {
+            0%, 100% { box-shadow: 0 4px 8px rgba(212, 175, 55, 0.3); }
+            50% { box-shadow: 0 4px 20px rgba(212, 175, 55, 0.6); }
+        }
+
+        .open-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(212, 175, 55, 0.5);
+        }
+
+        .card-back {
+            background: linear-gradient(135deg, #3a2a3a 0%, #4a3a4a 100%);
+            transform: rotateY(180deg);
+            border: 12px solid #5d4037;
+            border-image: url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cpattern id='border' width='20' height='20' patternUnits='userSpaceOnUse'%3E%3Cpath d='M0,0 L20,0 L20,20 L0,20 Z' fill='none' stroke='%23d4af37' stroke-width='2'/%3E%3C/g%3E%3C/defs%3E%3Crect width='100' height='100' fill='url(%23border)'/%3E%3C/svg%3E") 12;
+            padding: 25px;
+            position: relative;
+        }
+
+        .card-back::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cpattern id='dots' width='20' height='20' patternUnits='userSpaceOnUse'%3E%3Ccircle cx='10' cy='10' r='1' fill='%23d4af37' opacity='0.1'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='100%25' height='100%25' fill='url(%23dots)'/%3E%3C/svg%3E");
+            opacity: 0.3;
+            pointer-events: none;
+        }
+
+        .card-content {
+            position: relative;
+            z-index: 1;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .message-header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            padding-bottom: 15px;
+        }
+
+        .message-header h3 {
+            font-size: 2rem;
+            color: #d4af37;
+            font-family: 'Caveat', cursive;
+            margin-bottom: 5px;
+        }
+
+        .message-header p {
+            color: #b8a28a;
+            font-style: italic;
+        }
+
+        .message-box {
+            flex: 1;
+            background: rgba(42, 27, 42, 0.7);
+            border-radius: 5px;
+            padding: 20px;
+            border-left: 3px solid #d4af37;
+            overflow-y: auto;
+            margin-bottom: 15px;
+            scrollbar-width: thin;
+            scrollbar-color: #d4af37 rgba(42, 27, 42, 0.5);
+        }
+
+        .message-box::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .message-box::-webkit-scrollbar-track {
+            background: rgba(42, 27, 42, 0.5);
+            border-radius: 3px;
+        }
+
+        .message-box::-webkit-scrollbar-thumb {
+            background: #d4af37;
+            border-radius: 3px;
+        }
+
+        .message {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #e8d8c3;
+        }
+
+        .message p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #d4af37;
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        .signature {
+            text-align: right;
+            font-family: 'Caveat', cursive;
+            font-size: 1.8rem;
+            color: #d4af37;
+            margin-top: 10px;
+            padding-right: 20px;
+            position: relative;
+        }
+
+        .signature::before {
+            content: '~';
+            position: absolute;
+            left: -20px;
+            color: #b8a28a;
+        }
+
+        .vintage-decoration {
+            position: absolute;
+            font-size: 1.2rem;
+            color: #d4af37;
+            opacity: 0.5;
+        }
+
+        .vintage-decoration:nth-child(1) { top: 15px; left: 15px; }
+        .vintage-decoration:nth-child(2) { top: 15px; right: 15px; }
+        .vintage-decoration:nth-child(3) { bottom: 15px; left: 15px; }
+        .vintage-decoration:nth-child(4) { bottom: 15px; right: 15px; }
+
+        .year-2026 {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(42, 27, 42, 0.8);
+            padding: 10px 20px;
+            border-radius: 15px;
+            border: 2px solid #d4af37;
+            font-size: 1.5rem;
+            color: #d4af37;
+            font-family: 'Playfair Display', serif;
+            z-index: 3;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .music-control {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(42, 27, 42, 0.8);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 10;
+            border: 2px solid #d4af37;
+            transition: all 0.3s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .music-control:hover {
+            transform: scale(1.1);
+            background: rgba(42, 27, 42, 0.9);
+        }
+
+        .music-control i {
+            font-size: 1.5rem;
+            color: #d4af37;
+        }
+
+        .instructions {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 0.9rem;
+            color: #b8a28a;
+            max-width: 90%;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        .retro-border {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 2px;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .page-turn {
+            position: absolute;
+            top: 50%;
+            right: -15px;
+            transform: translateY(-50%);
+            width: 30px;
+            height: 60px;
+            background: linear-gradient(to right, #5d4037, #3a2a3a);
+            border-radius: 0 5px 5px 0;
+            border: 2px solid #d4af37;
+            border-left: none;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #d4af37;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .page-turn:hover {
+            background: linear-gradient(to right, #6d5047, #4a3a4a);
+        }
+
+        @media (max-width: 500px) {
+            .title {
+                font-size: 2.2rem;
+            }
+            
+            .card-wrapper {
+                height: 350px;
+            }
+            
+            .card-front h2 {
+                font-size: 2rem;
+            }
+            
+            .card-front p {
+                font-size: 1.1rem;
+            }
+            
+            .message-header h3 {
+                font-size: 1.7rem;
+            }
+            
+            .message {
+                font-size: 1rem;
+            }
+            
+            .year-2026 {
+                font-size: 1.2rem;
+                padding: 8px 15px;
+                top: 10px;
+                right: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="vintage-pattern"></div>
+    
+    <div class="year-2026">
+        2026 ✨
+    </div>
+    
+    <div class="container">
+        <h1 class="title">С Новым 2026 Годом!</h1>
+        
+        <div class="card-wrapper">
+            <div class="card" id="card">
+                <div class="card-front">
+                    <div class="retro-border"></div>
+                    <div class="vintage-decoration">✦</div>
+                    <div class="vintage-decoration">✦</div>
+                    <div class="vintage-decoration">✦</div>
+                    <div class="vintage-decoration">✦</div>
+                    
+                    <div class="card-front-content">
+                        <h2>Для Тебя</h2>
+                        <p>В этой открытке спрятано новогоднее послание...</p>
+                        <button class="open-button" id="openBtn">
+                            <i class="fas fa-book-open"></i> Открыть письмо
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="card-back">
+                    <div class="retro-border"></div>
+                    <div class="vintage-decoration">❄️</div>
+                    <div class="vintage-decoration">✨</div>
+                    <div class="vintage-decoration">🎄</div>
+                    <div class="vintage-decoration">💫</div>
+                    
+                    <div class="card-content">
+                        <div class="message-header">
+                            <h3>Моему дорогому...</h3>
+                            <p>31 декабря 2025 года</p>
+                        </div>
+                        
+                        <div class="message-box">
+                            <div class="message">
+                                <p>Дорогой, встречая этот Новый 2026 год, я хочу сказать тебе самые важные слова...</p>
+                                
+                                <p>Ты вошёл в мою жизнь как тихое зимнее чудо. <span class="highlight">Каждый наш разговор, каждая улыбка через экран</span> — это как огонёк в тёмном зимнем небе.</p>
+                                
+                                <p>Да, километры лежат между нами, и у нас нет ещё совместных фотографий у ёлки. Но есть нечто большее — <span class="highlight">наши слова, которыми мы согревали друг друга все эти месяцы.</span> Наши мечты, которые мы строили вместе, глядя на одни и те же звёзды, хоть и из разных окон.</p>
+                                
+                                <p>В эту волшебную ночь я загадываю лишь одно желание, но самое важное: <span class="highlight">чтобы 2026 год стал для нас годом встречи.</span> Чтобы экран телефона превратился в твои глаза передо мной, а голос в наушниках — в твоё живое «привет».</p>
+                                
+                                <p>Я верю, что всё, о чём мы говорили в наших бесконечных диалогах, сбудется. Что расстояния растворятся, а наша первая встреча станет самой тёплой зимней сказкой.</p>
+                                
+                                <p>Пусть этот год подарит нам общие снежинки, первый совместный бокал шампанского и ту самую фотографию, где мы вместе у новогодней ёлки.</p>
+                                
+                                <p>С наилучшими пожеланиями и верой в наше общее будущее...</p>
+                            </div>
+                        </div>
+                        
+                        <div class="signature">
+                            Тот, кто всегда думает о тебе
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            Нажми на кнопку или на саму открытку, чтобы открыть послание
+        </div>
+    </div>
+    
+    <div class="music-control" id="musicControl">
+        <i class="fas fa-play"></i>
+    </div>
+    
+    <audio id="bgMusic" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-a-very-christmas-loop-119.mp3" type="audio/mpeg">
+        <source src="https://assets.mixkit.co/music/preview/mixkit-fireplace-110.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const card = document.getElementById('card');
+            const openBtn = document.getElementById('openBtn');
+            const cardWrapper = document.querySelector('.card-wrapper');
+            const bgMusic = document.getElementById('bgMusic');
+            const musicControl = document.getElementById('musicControl');
+            let isCardOpen = false;
+            let isMusicPlaying = false;
+
+            function openCard() {
+                isCardOpen = true;
+                card.classList.add('open');
+                
+                if (!isMusicPlaying) {
+                    bgMusic.volume = 0.3;
+                    bgMusic.play().then(() => {
+                        isMusicPlaying = true;
+                        musicControl.innerHTML = '<i class="fas fa-pause"></i>';
+                        console.log("Музыка включена");
+                    }).catch(error => {
+                        console.log("Автовоспроизведение заблокировано: " + error);
+                        musicControl.style.display = 'flex';
+                    });
+                }
+                
+                if (navigator.vibrate) {
+                    navigator.vibrate([30, 50, 30]);
+                }
+                
+                createSnowEffect();
+            }
+
+            function closeCard() {
+                isCardOpen = false;
+                card.classList.remove('open');
+            }
+
+            function toggleCard() {
+                if (isCardOpen) {
+                    closeCard();
+                } else {
+                    openCard();
+                }
+            }
+
+            openBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                openCard();
+            });
+
+            cardWrapper.addEventListener('click', function() {
+                toggleCard();
+            });
+
+            cardWrapper.addEventListener('mouseenter', function() {
+                if (!isCardOpen) {
+                    cardWrapper.style.transform = 'translateY(-5px)';
+                    cardWrapper.style.transition = 'transform 0.3s';
+                }
+            });
+
+            cardWrapper.addEventListener('mouseleave', function() {
+                cardWrapper.style.transform = 'translateY(0)';
+            });
+
+            musicControl.addEventListener('click', function(e) {
+                e.stopPropagation();
+                
+                if (isMusicPlaying) {
+                    bgMusic.pause();
+                    musicControl.innerHTML = '<i class="fas fa-play"></i>';
+                    isMusicPlaying = false;
+                    console.log("Музыка выключена");
+                } else {
+                    bgMusic.volume = 0.3;
+                    bgMusic.play().then(() => {
+                        musicControl.innerHTML = '<i class="fas fa-pause"></i>';
+                        isMusicPlaying = true;
+                        console.log("Музыка включена вручную");
+                    }).catch(error => {
+                        console.log("Ошибка воспроизведения: " + error);
+                        alert('Для включения музыки нажмите разрешить автовоспроизведение или включите звук в браузере');
+                    });
+                }
+            });
+
+            function createSnowEffect() {
+                if (!isCardOpen) return;
+                
+                const snowContainer = document.createElement('div');
+                snowContainer.style.position = 'fixed';
+                snowContainer.style.top = '0';
+                snowContainer.style.left = '0';
+                snowContainer.style.width = '100%';
+                snowContainer.style.height = '100%';
+                snowContainer.style.pointerEvents = 'none';
+                snowContainer.style.zIndex = '1000';
+                document.body.appendChild(snowContainer);
+
+                for (let i = 0; i < 50; i++) {
+                    const snowflake = document.createElement('div');
+                    snowflake.innerHTML = '❄️';
+                    snowflake.style.position = 'absolute';
+                    snowflake.style.fontSize = `${Math.random() * 15 + 10}px`;
+                    snowflake.style.left = `${Math.random() * 100}%`;
+                    snowflake.style.top = '-30px';
+                    snowflake.style.opacity = Math.random() * 0.5 + 0.3;
+                    snowflake.style.color = '#d4af37';
+                    
+                    const duration = Math.random() * 3 + 2;
+                    const delay = Math.random() * 2;
+                    const endX = (Math.random() - 0.5) * 100;
+                    
+                    snowflake.style.animation = `
+                        snowFall ${duration}s ${delay}s linear forwards,
+                        spin ${Math.random() * 3 + 2}s linear infinite
+                    `;
+                    
+                    const style = document.createElement('style');
+                    style.textContent = `
+                        @keyframes snowFall${i} {
+                            0% {
+                                transform: translate(0, 0) rotate(0deg);
+                                opacity: ${snowflake.style.opacity};
+                            }
+                            100% {
+                                transform: translate(${endX}px, 120vh) rotate(${Math.random() * 360}deg);
+                                opacity: 0;
+                            }
+                        }
+                    `;
+                    
+                    document.head.appendChild(style);
+                    snowflake.style.animation = `snowFall${i} ${duration}s ${delay}s linear forwards`;
+                    
+                    snowContainer.appendChild(snowflake);
+                    
+                    setTimeout(() => {
+                        if (snowflake.parentNode) {
+                            snowflake.remove();
+                        }
+                        if (style.parentNode) {
+                            style.remove();
+                        }
+                    }, (duration + delay) * 1000);
+                }
+
+                setTimeout(() => {
+                    if (snowContainer.parentNode) {
+                        snowContainer.remove();
+                    }
+                }, 5000);
+            }
+
+            document.addEventListener('keydown', function(e) {
+                if (e.code === 'Space' || e.code === 'Enter') {
+                    toggleCard();
+                }
+                if (e.code === 'KeyM') {
+                    musicControl.click();
+                }
+                if (e.code === 'Escape' && isCardOpen) {
+                    closeCard();
+                }
+            });
+
+            const vintageDecorations = document.querySelectorAll('.vintage-decoration');
+            vintageDecorations.forEach((decor, index) => {
+                decor.style.animation = `float ${Math.random() * 5 + 3}s infinite alternate`;
+                decor.style.animationDelay = `${index * 0.5}s`;
+            });
+
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes float {
+                    0%, 100% { transform: translateY(0); }
+                    50% { transform: translateY(-5px); }
+                }
+                
+                @keyframes snowFall {
+                    0% { transform: translateY(0) rotate(0deg); }
+                    100% { transform: translateY(100vh) rotate(360deg); }
+                }
+                
+                @keyframes spin {
+                    from { transform: rotate(0deg); }
+                    to { transform: rotate(360deg); }
+                }
+            `;
+            document.head.appendChild(style);
+
+            console.log("Открытка загружена. Нажмите кнопку 'Открыть письмо' или на саму открытку.");
+            console.log("Для включения музыки нажмите на кнопку с ноткой в правом нижнем углу.");
+        });
+    </script>
+</body>
+</html>
